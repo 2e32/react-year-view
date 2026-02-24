@@ -1,0 +1,94 @@
+.e-year-view {
+  display: inline-block;
+  padding: 4px;
+}
+
+.e-year-view--block {
+  display: block;
+}
+
+.e-year-view__rows {
+  display: flex;
+  flex-direction: column;
+  row-gap: 8px;
+}
+
+.e-year-view__row {
+  display: flex;
+  column-gap: 8px;
+}
+
+.e-year-view__row-item {
+  flex: 1;
+}
+
+.e-year-view__year,
+.e-year-view__empty-year {
+  min-width: 64px;
+  width: 100%;
+  height: 36px;
+  background-color: transparent;
+  border: 1px solid transparent;
+  box-sizing: border-box;
+}
+
+.e-year-view__year {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 8px;
+  font-size: 14px;
+  border-radius: 4px;
+}
+
+.e-year-view__year:focus {
+  outline: none;
+}
+
+.e-year-view__year:focus-visible {
+  background-color: rgb(0 0 0 / 0.1);
+}
+
+.e-year-view__year:not(:disabled):hover {
+  background-color: rgb(0 0 0 / 0.05);
+  cursor: pointer;
+}
+
+.e-year-view__year:disabled {
+  color: var(--e-colors-disabled);
+}
+
+.e-year-view__year--selected {
+  color: #fff;
+  background-color: var(--e-colors-blue);
+}
+
+.e-year-view__year--selected:not(:disabled):hover {
+  background-color: #0064d9;
+}
+
+.e-year-view__year--selected:focus-visible {
+  background-color: #0059c1;
+}
+
+.e-year-view__year--selected:disabled {
+  background-color: rgb(0 0 0 / 0.1);
+}
+
+.e-year-view__year--current:not(.e-year-view__year--selected) {
+  color: var(--e-colors-blue);
+  border-color: var(--e-colors-blue);
+}
+
+.e-year-view__year--current:not(.e-year-view__year--selected):not(:disabled):hover {
+  background-color: #e3f2fd;
+}
+
+.e-year-view__year--current:not(.e-year-view__year--selected):focus-visible {
+  background-color: #e7f5ff;
+}
+
+.e-year-view__year--current:not(.e-year-view__year--selected):disabled {
+  color: var(--e-colors-disabled);
+  border-color: var(--e-colors-disabled);
+}
